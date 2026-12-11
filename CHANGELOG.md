@@ -1,3 +1,9 @@
+#### 3.1.3 (2026-12-11)
+
+##### Chores
+
+* **deps:**  massive update 2026-12 ([#10](https://github.com/JointlyTech/cache-candidate-plugin-dependency-keys/pull/10)) ([87d786b5](https://github.com/JointlyTech/cache-candidate-plugin-dependency-keys/commit/87d786b53cd4cbc8ddd8912afe0e20068e3f531c))
+
 #### 3.1.2 (2026-10-07)
 
 ##### Chores
